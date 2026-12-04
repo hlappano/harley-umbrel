@@ -4,7 +4,7 @@ name: Simple Jade Pin Server
 tagline: Blockstream Jade Pin Server (from local developers)
 icon: https://raw.githubusercontent.com/hlappano/harley-umbrel/master/images/simple-jade-pin-server/icon.png
 category: bitcoin
-version: "v2.0.0"
+version: "v2.0.1"
 port: 8107
 description: >-
       A self-hosted blind PIN oracle for the Blockstream Jade, packaged as a desktop application that runs entirely offline.
@@ -24,9 +24,12 @@ gallery:
   - https://raw.githubusercontent.com/hlappano/harley-umbrel/master/images/simple-jade-pin-server/image_1.png
   - https://raw.githubusercontent.com/hlappano/harley-umbrel/master/images/simple-jade-pin-server/image_2.png
 releaseNotes: >-
-  Release 2.0.0
+  Release 2.0.1
 
   - HLappano's Release of SimpleJadePinServer
+  v2.0.1
+  - Fix QR Code persiting.
+  v2.0.0
   - Svelte Frontend
   - Gevent Flask Backend
   - Camera auto zoom and auto focus for supported devices.

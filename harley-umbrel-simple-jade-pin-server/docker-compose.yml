@@ -6,7 +6,7 @@ services:
       APP_PORT: 5000
       PROXY_AUTH_ADD: 'true'
   server:
-    image: hlappano/simple-jade-pin-server:v2.0.0
+    image: hlappano/simple-jade-pin-server:v2.0.1
     environment:
       # Proxy Port for backend server
       PUBLIC_JADE_SERVER_PROXY_PORT: 18081
